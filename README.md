@@ -16,7 +16,6 @@ A hands-on binary classification project that predicts student depression with *
 - [Key Takeaways](#key-takeaways)
 - [Getting Started](#getting-started)
 - [Project Structure](#project-structure)
-- [Possible next steps](#possible-next-steps)
 - [License and attribution](#license-and-attribution)
  
 ---
