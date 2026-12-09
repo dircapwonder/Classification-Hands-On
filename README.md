@@ -71,14 +71,6 @@ from dotenv import load_dotenv
 load_dotenv()
 ```
 
-## Tech stack
-
-Python, pandas, NumPy, scikit-learn, imbalanced-learn, seaborn, matplotlib, kagglehub
-
-## Possible next steps
-
-- Deeper exploratory data analysis (EDA)
-- Checking for potential data leakage, especially around `Health_condition`
-- Feature engineering
-- Using `drop="first"` in One-Hot Encoding
-- Threshold tuning
+## License and attribution
+ 
+The dataset used in this project, [Student Depression Detection Dataset](https://www.kaggle.com/datasets/mkhoirulmustaqim/student-depression-detection-dataset) by `mkhoirulmustaqim` on Kaggle, is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The dataset is not redistributed in this repository; it is downloaded from Kaggle when the notebook is run
